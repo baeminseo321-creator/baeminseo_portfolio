@@ -30,7 +30,7 @@ body{padding-top:0}
 .project-page-art{pointer-events:none}
 
 /* Fixed navigation uses the matching top strip from the exported Figma artwork. */
-.site-nav{position:fixed;inset:0 0 auto;z-index:20;height:clamp(56px,4.4vw,112px);display:block;padding:0;background-color:#393027;background-image:url('./assets/portfolio-figma.webp');background-size:100vw auto;background-position:top left;background-repeat:no-repeat}
+.site-nav{position:fixed;inset:0 0 auto;z-index:20;height:clamp(56px,4.4vw,112px);display:block;padding:0;background-color:#393027;background-image:url('./assets/portfolio-figma.webp');background-size:100% auto;background-position:top left;background-repeat:no-repeat}
 .site-brand{position:absolute;left:5.2%;top:0;width:5.8%;height:100%;padding:0;font-size:0}
 .site-nav nav{position:absolute;inset:0;display:block}
 .site-nav nav a{position:absolute;top:0;height:100%;font-size:0;letter-spacing:0}
