@@ -4,42 +4,66 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#393027" />
-    <title>포트폴리오 웹사이트</title>
-    <style>
-      html,
-      body {
-        width: 100%;
-        height: 100%;
-        margin: 0;
-        background: #393027;
-      }
-
-      body {
-        overflow: hidden;
-      }
-
-      .prototype-frame {
-        width: 100vw;
-        height: 100vh;
-        height: 100dvh;
-        margin: 0 auto;
-      }
-
-      iframe {
-        display: block;
-        width: 100%;
-        height: 100%;
-        border: 0;
-      }
-    </style>
+    <meta name="description" content="배민서의 포트폴리오. 일상 속 발견을 디자인으로 표현합니다." />
+    <title>배민서 — seen portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
   </head>
   <body>
-    <main class="prototype-frame">
-      <iframe
-        title="포트폴리오 Figma 프로토타입"
-        src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2Fl4zBEDKs0SeuVBdFxSVyY1%3Fnode-id%3D465-370%26p%3Df%26scaling%3Dscale-down-width%26content-scaling%3Dfixed%26page-id%3D465%253A369"
-        allowfullscreen
-      ></iframe>
+    <header class="site-nav">
+      <a class="site-brand" href="#top" aria-label="seen 포트폴리오 맨 위로">seen</a>
+      <nav aria-label="주요 메뉴">
+        <a href="#profile">PROFILE</a>
+        <a href="#work">WORK</a>
+      </nav>
+    </header>
+
+    <main class="portfolio" id="top">
+      <object
+        class="portfolio-art"
+        data-scroll-svg
+        data="./assets/portfolio-interactive.svg"
+        type="image/svg+xml"
+        role="img"
+        aria-label="배민서 포트폴리오: 소개, 프로필, 오름, 놉, Routii, 왓챠피디아 프로젝트"
+      >
+        <img class="portfolio-art-fallback" src="./assets/portfolio-figma.webp" alt="배민서 포트폴리오" />
+      </object>
+
+      <span class="profile-target" id="profile" aria-hidden="true"></span>
+      <span class="work-target" id="work" aria-hidden="true"></span>
+      <span class="contact-target" id="contact" aria-hidden="true"></span>
+
+      <div class="work-controls" aria-label="포트폴리오 프로젝트">
+        <button class="hotspot category category-uiux" type="button" data-category="uiux" aria-label="UI/UX 프로젝트" aria-pressed="true">UI/UX</button>
+        <button class="hotspot category category-web" type="button" data-category="web" aria-label="WEB 프로젝트" aria-pressed="false">WEB</button>
+        <button class="hotspot category category-motion" type="button" data-category="motion" aria-label="MOTION 프로젝트" aria-pressed="false">MOTION</button>
+        <button class="hotspot category category-more" type="button" data-category="more" aria-label="MORE 프로젝트" aria-pressed="false">MORE</button>
+
+        <a class="hotspot project project-oreum" href="./project-oreum.html" aria-label="오름 프로젝트 자세히 보기">
+          <span class="project-reveal-text">오름 프로젝트 보기 ↗</span>
+        </a>
+        <button class="hotspot project project-nop" type="button" data-project="nop" aria-label="놉 프로젝트 자세히 보기">
+          <span class="project-reveal-text">놉 프로젝트 보기 ↗</span>
+        </button>
+        <button class="hotspot project project-routii" type="button" data-project="routii" aria-label="Routii 프로젝트 자세히 보기">
+          <span class="project-reveal-text">Routii 프로젝트 보기 ↗</span>
+        </button>
+        <button class="hotspot project project-watcha" type="button" data-project="watcha" aria-label="왓챠피디아 프로젝트 자세히 보기">
+          <span class="project-reveal-text">왓챠피디아 프로젝트 보기 ↗</span>
+        </button>
+        <a class="hotspot contact-link" href="mailto:baeminseo321@gmail.com" aria-label="이메일 보내기"></a>
+      </div>
     </main>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="닫기">×</button>
+      <p class="dialog-kicker">SELECTED WORK · 2026</p>
+      <h1 id="dialog-title"></h1>
+      <p class="dialog-description"></p>
+      <p class="dialog-meta"></p>
+      <a class="dialog-contact" href="mailto:baeminseo321@gmail.com">프로젝트 문의 ↗</a>
+    </dialog>
+    <div class="category-note" role="status" aria-live="polite"></div>
   </body>
 </html>
