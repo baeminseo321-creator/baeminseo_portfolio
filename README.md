@@ -1,4 +1,4 @@
-# 배민서 포트폴리오 웹사이트
+# baeminseo_portfolio
 
 GitHub Pages의 시작 페이지에서 Figma 포트폴리오 프로토타입을 직접 표시합니다. Figma 원본 프로토타입의 화면과 연결된 인터랙션이 iframe 안에서 동작하며, 사이트는 화면 전체를 사용합니다.
 
